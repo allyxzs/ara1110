@@ -1,0 +1,61 @@
+{
+  "goal_minutes": 30,
+  "records": [
+    {
+      "date": "2026-12-11",
+      "steps": 4200,
+      "active_minutes": 18,
+      "breaks": 3,
+      "stretch_minutes": 5,
+      "water_glasses": 5
+    },
+    {
+      "date": "2026-12-12",
+      "steps": 6800,
+      "active_minutes": 32,
+      "breaks": 5,
+      "stretch_minutes": 8,
+      "water_glasses": 7
+    },
+    {
+      "date": "2026-12-13",
+      "steps": 9100,
+      "active_minutes": 45,
+      "breaks": 6,
+      "stretch_minutes": 10,
+      "water_glasses": 8
+    },
+    {
+      "date": "2026-12-14",
+      "steps": 3100,
+      "active_minutes": 12,
+      "breaks": 2,
+      "stretch_minutes": 0,
+      "water_glasses": 4
+    },
+    {
+      "date": "2026-12-15",
+      "steps": 7400,
+      "active_minutes": 36,
+      "breaks": 5,
+      "stretch_minutes": 8,
+      "water_glasses": 7
+    },
+    {
+      "date": "2026-12-16",
+      "steps": 8200,
+      "active_minutes": 40,
+      "breaks": 7,
+      "stretch_minutes": 12,
+      "water_glasses": 8
+    },
+    {
+      "date": "2026-12-17",
+      "steps": 5600,
+      "active_minutes": 28,
+      "breaks": 4,
+      "stretch_minutes": 6,
+      "water_glasses": 6
+    }
+  ]
+}
