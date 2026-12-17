@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Active minutes per day">
+<rect width="880" height="460" fill="#020617"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#e0f2fe">ARA 1110 — Active minutes per day</text>
+<line x1="60" y1="190.0" x2="840" y2="190.0" stroke="#38bdf8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="700" y="180.0" font-family="monospace" font-size="13" fill="#7dd3fc">personal goal 30 min</text>
+<rect x="84.5" y="270.0" width="62.4" height="120.0" rx="12" fill="#0ea5e9"/>
+<text x="115.7" y="258.0" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#e0f2fe">18</text>
+<text x="115.7" y="420" text-anchor="middle" font-family="monospace" font-size="13" fill="#93c5fd">12-11</text>
+<rect x="195.9" y="176.7" width="62.4" height="213.3" rx="12" fill="#2563eb"/>
+<text x="227.1" y="164.7" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#e0f2fe">32</text>
+<text x="227.1" y="420" text-anchor="middle" font-family="monospace" font-size="13" fill="#93c5fd">12-12</text>
+<rect x="307.4" y="90.0" width="62.4" height="300.0" rx="12" fill="#2563eb"/>
+<text x="338.6" y="78.0" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#e0f2fe">45</text>
+<text x="338.6" y="420" text-anchor="middle" font-family="monospace" font-size="13" fill="#93c5fd">12-13</text>
+<rect x="418.8" y="310.0" width="62.4" height="80.0" rx="12" fill="#0ea5e9"/>
+<text x="450.0" y="298.0" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#e0f2fe">12</text>
+<text x="450.0" y="420" text-anchor="middle" font-family="monospace" font-size="13" fill="#93c5fd">12-14</text>
+<rect x="530.2" y="150.0" width="62.4" height="240.0" rx="12" fill="#2563eb"/>
+<text x="561.4" y="138.0" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#e0f2fe">36</text>
+<text x="561.4" y="420" text-anchor="middle" font-family="monospace" font-size="13" fill="#93c5fd">12-15</text>
+<rect x="641.7" y="123.3" width="62.4" height="266.7" rx="12" fill="#2563eb"/>
+<text x="672.9" y="111.3" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#e0f2fe">40</text>
+<text x="672.9" y="420" text-anchor="middle" font-family="monospace" font-size="13" fill="#93c5fd">12-16</text>
+<rect x="753.1" y="203.3" width="62.4" height="186.7" rx="12" fill="#0ea5e9"/>
+<text x="784.3" y="191.3" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#e0f2fe">28</text>
+<text x="784.3" y="420" text-anchor="middle" font-family="monospace" font-size="13" fill="#93c5fd">12-17</text>
+</svg>
